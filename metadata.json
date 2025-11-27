@@ -1,0 +1,5 @@
+{
+  "name": "ThaiStock AI Analyst",
+  "description": "แอปพลิเคชันวิเคราะห์หุ้นไทยอัจฉริยะสำหรับนักบัญชีและการเงิน โดยใช้ Gemini AI ช่วยวิเคราะห์แนวโน้ม ราคา และแนะนำกลยุทธ์การลงทุน",
+  "requestFramePermissions": []
+}
